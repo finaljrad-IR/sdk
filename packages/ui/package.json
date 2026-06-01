@@ -56,7 +56,7 @@
     "@types/ua-parser-js": "^0.7.36",
     "is-plain-object": "^5.0.0",
     "qrcode-generator": "^1.4.4",
-    "rollup": "^4.46.2",
+    "rollup": "^4.59.0",
     "rollup-plugin-dts": "^6.2.1",
     "solid-devtools": "^0.24.7",
     "solid-floating-ui": "^0.3.1",
@@ -64,7 +64,7 @@
     "solid-styled-components": "^0.28.5",
     "solid-transition-group": "^0.3.0",
     "typescript": "^5.9.2",
-    "vite": "^7.0.6",
+    "vite": "^7.3.2",
     "vite-plugin-solid": "^2.11.8"
   },
   "typedoc": {
